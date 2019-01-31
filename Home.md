@@ -16,27 +16,43 @@ The main objectives of this lab were to learn how to properly solder components 
 ![](https://github.com/csandersc142/BAE305-Sp19-Lab2/blob/master/Motor.jpg)
 
 2x Front Motor Mount
+
 2x Rear Motor Mount
+
 2x Wheel
 ![](https://github.com/csandersc142/BAE305-Sp19-Lab2/blob/master/wheels.jpg)
 
 2x Line Follower Sensors
+
 2x 3-wire Jumper Cable
+
 1x Line Follower Mount
+
 1x Line Follower Mount Plate
+
 4x Side Strut
+
 1x Nub Caster
 ![](https://github.com/csandersc142/BAE305-Sp19-Lab2/blob/master/taildragger.jpg)
 
 1x Battery Holder
+
 1x Battery Pack Clip
+
 4x AA Batteries
+
 1x Arduino Board
+
 1x Breadboard (white)
+
 1x Breadboard (blue)
+
 1x Breadboard Power Supply Stick
+
 1x Motor Driver Dual TB6612FNG 
+
 2x Arduino Mounts
+
 Various Wires
 ![](https://github.com/csandersc142/BAE305-Sp19-Lab2/blob/master/sensor%20wires.jpg)
 
@@ -44,7 +60,9 @@ Soldering Iron
 ![](https://github.com/csandersc142/BAE305-Sp19-Lab2/blob/master/Soldering%20Iron.png)
 
 Practice Soldering Circuit Board
+
 Solder
+
 Wet Paper Towel for Tinning Soldering Iron
 
 # Assembly Procedures
