@@ -9,7 +9,9 @@ The main objectives of this lab were to learn how to properly solder components 
 ![](https://github.com/csandersc142/BAE305-Sp19-Lab2/blob/master/Parts%20from%20Sparkfun.jpg)
 
 1x Bottom Chassis Plate
+
 1x Top Chassis Plate
+
 2x Motors
 ![](https://github.com/csandersc142/BAE305-Sp19-Lab2/blob/master/Motor.jpg)
 
